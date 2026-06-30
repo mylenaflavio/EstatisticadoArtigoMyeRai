@@ -1,0 +1,400 @@
+httpie\plugins\base.py:58: error: Incompatible default for parameter "username" (default has type "None", parameter has type "str")  [assignment]
+httpie\plugins\base.py:58: note: PEP 484 prohibits implicit Optional. Accordingly, mypy has changed its default to no_implicit_optional=True
+httpie\plugins\base.py:58: note: Use https://github.com/hauntsaninja/no_implicit_optional to automatically upgrade your codebase
+httpie\plugins\base.py:58: error: Incompatible default for parameter "password" (default has type "None", parameter has type "str")  [assignment]
+httpie\output\ui\palette.py:99: error: Incompatible return value type (got "str | None", expected "str")  [return-value]
+httpie\output\ui\palette.py:99: error: Argument 1 to "get_color" has incompatible type "str"; expected "PieColor"  [arg-type]
+httpie\output\ui\palette.py:238: error: Value of type "Collection[str]" is not indexable  [index]
+httpie\output\ui\palette.py:239: error: "Collection[str]" has no attribute "keys"  [attr-defined]
+httpie\output\lexers\json.py:3: error: Library stubs not installed for "pygments.lexer"  [import-untyped]
+httpie\output\lexers\json.py:4: error: Library stubs not installed for "pygments.lexers.data"  [import-untyped]
+httpie\output\lexers\json.py:5: error: Library stubs not installed for "pygments.token"  [import-untyped]
+httpie\cli\dicts.py:3: error: Cannot find implementation or library stub for module named "multidict"  [import-not-found]
+httpie\cli\nested_json\tokens.py:68: error: Missing return statement  [return]
+httpie\cli\nested_json\tokens.py:72: error: Unsupported operand types for + ("str" and "int")  [operator]
+httpie\cli\nested_json\tokens.py:72: error: Unsupported operand types for + ("str" and "None")  [operator]
+httpie\cli\nested_json\tokens.py:72: note: Right operand is of type "str | int | None"
+httpie\cli\utils.py:54: error: Incompatible return value type (got "Iterable[T]", expected "T")  [return-value]
+httpie\cli\utils.py:59: error: Unexpected keyword argument "isolation_mode"  [call-arg]
+httpie\cli\utils.py:63: error: Incompatible return value type (got "str | None", expected "str")  [return-value]
+httpie\cli\utils.py:70: error: Unsupported right operand type for in ("T")  [operator]
+httpie\cli\utils.py:74: error: No overload variant of "sorted" matches argument type "T"  [call-overload]
+httpie\cli\utils.py:74: note: Possible overload variants:
+httpie\cli\utils.py:74: note:     def [SupportsRichComparisonT: SupportsDunderLT[Any] | SupportsDunderGT[Any]] sorted(Iterable[SupportsRichComparisonT], /, *, key: None = ..., reverse: bool = ...) -> list[SupportsRichComparisonT]
+httpie\cli\utils.py:74: note:     def [_T] sorted(Iterable[_T], /, *, key: Callable[[_T], SupportsDunderLT[Any] | SupportsDunderGT[Any]], reverse: bool = ...) -> list[_T]
+httpie\cli\utils.py:76: error: No overload variant of "iter" matches argument type "T"  [call-overload]
+httpie\cli\utils.py:76: note: Possible overload variants:
+httpie\cli\utils.py:76: note:     def [_SupportsNextT_co: SupportsNext[Any]] iter(SupportsIter[_SupportsNextT_co], /) -> _SupportsNextT_co
+httpie\cli\utils.py:76: note:     def [_T] iter(_GetItemIterable[_T], /) -> Iterator[_T]
+httpie\cli\utils.py:76: note:     def [_T] iter(Callable[[], _T | None], None, /) -> Iterator[_T]
+httpie\cli\utils.py:76: note:     def [_T] iter(Callable[[], _T], object, /) -> Iterator[_T]
+httpie\plugins\builtin.py:3: error: Library stubs not installed for "requests.auth"  [import-untyped]
+httpie\plugins\builtin.py:3: error: Library stubs not installed for "requests"  [import-untyped]
+httpie\plugins\builtin.py:10: error: Incompatible types in assignment (expression has type "str", base class "BasePlugin" defined the type as "None")  [assignment]
+httpie\plugins\builtin.py:48: error: Incompatible types in assignment (expression has type "str", base class "BasePlugin" defined the type as "None")  [assignment]
+httpie\plugins\builtin.py:49: error: Incompatible types in assignment (expression has type "str", base class "AuthPlugin" defined the type as "None")  [assignment]
+httpie\plugins\builtin.py:53: error: Signature of "get_auth" incompatible with supertype "httpie.plugins.base.AuthPlugin"  [override]
+httpie\plugins\builtin.py:53: note:      Superclass:
+httpie\plugins\builtin.py:53: note:          def get_auth(self, username: str = ..., password: str = ...) -> Any
+httpie\plugins\builtin.py:53: note:      Subclass:
+httpie\plugins\builtin.py:53: note:          def get_auth(self, username: str, password: str) -> HTTPBasicAuth
+httpie\plugins\builtin.py:58: error: Incompatible types in assignment (expression has type "str", base class "BasePlugin" defined the type as "None")  [assignment]
+httpie\plugins\builtin.py:59: error: Incompatible types in assignment (expression has type "str", base class "AuthPlugin" defined the type as "None")  [assignment]
+httpie\plugins\builtin.py:63: error: Signature of "get_auth" incompatible with supertype "httpie.plugins.base.AuthPlugin"  [override]
+httpie\plugins\builtin.py:63: note:      Superclass:
+httpie\plugins\builtin.py:63: note:          def get_auth(self, username: str = ..., password: str = ...) -> Any
+httpie\plugins\builtin.py:63: note:      Subclass:
+httpie\plugins\builtin.py:63: note:          def get_auth(self, username: str, password: str) -> Any
+httpie\plugins\builtin.py:72: error: Incompatible types in assignment (expression has type "str", base class "BasePlugin" defined the type as "None")  [assignment]
+httpie\plugins\builtin.py:73: error: Incompatible types in assignment (expression has type "str", base class "AuthPlugin" defined the type as "None")  [assignment]
+httpie\plugins\builtin.py:78: error: Signature of "get_auth" incompatible with supertype "httpie.plugins.base.AuthPlugin"  [override]
+httpie\plugins\builtin.py:78: note:      Superclass:
+httpie\plugins\builtin.py:78: note:          def get_auth(self, username: str = ..., password: str = ...) -> Any
+httpie\plugins\builtin.py:78: note:      Subclass:
+httpie\plugins\builtin.py:78: note:          def get_auth(self, **kwargs: Any) -> Any
+httpie\plugins\builtin.py:79: error: Argument 1 to "HTTPBearerAuth" has incompatible type "None"; expected "str"  [arg-type]
+httpie\output\lexers\http.py:2: error: Library stubs not installed for "pygments"  [import-untyped]
+httpie\adapters.py:2: error: Library stubs not installed for "requests.adapters"  [import-untyped]
+httpie\output\formatters\headers.py:17: error: Incompatible types in assignment (expression has type "list[str]", variable has type "str")  [assignment]
+httpie\output\formatters\headers.py:18: error: No overload variant of "__add__" of "list" matches argument type "str"  [operator]
+httpie\output\formatters\headers.py:18: note: Possible overload variants:
+httpie\output\formatters\headers.py:18: note:     def __add__(self, list[str], /) -> list[str]
+httpie\output\formatters\headers.py:18: note:     def [_S] __add__(self, list[_S], /) -> list[_S | str]
+httpie\cli\nested_json\parse.py:130: error: Need type annotation for "buffer" (hint: "buffer: list[<type>] = ...")  [var-annotated]
+httpie\cli\nested_json\parse.py:145: error: "object" not callable  [operator]
+httpie\cli\nested_json\interpret.py:80: error: Unsupported operand types for > ("int" and "None")  [operator]
+httpie\cli\nested_json\interpret.py:80: note: Left operand is of type "str | int | None"
+httpie\cli\nested_json\interpret.py:80: error: Unsupported operand types for < ("str" and "int")  [operator]
+httpie\cli\nested_json\interpret.py:87: error: Unsupported operand types for - ("str" and "int")  [operator]
+httpie\cli\nested_json\interpret.py:87: error: Unsupported operand types for - ("None" and "int")  [operator]
+httpie\cli\nested_json\interpret.py:87: note: Left operand is of type "str | int | None"
+httpie\compat.py:12: error: Cannot assign to a type  [misc]
+httpie\compat.py:25: error: Name "cached_property" already defined (possibly by an import)  [no-redef]
+httpie\compat.py:101: error: "PackageMetadata" has no attribute "get"  [attr-defined]
+httpie\utils.py:13: error: Module "http.cookiejar" has no attribute "parse_ns_headers"  [attr-defined]
+httpie\utils.py:19: error: Library stubs not installed for "requests.auth"  [import-untyped]
+httpie\utils.py:19: error: Library stubs not installed for "requests"  [import-untyped]
+httpie\utils.py:65: error: Return type "list[tuple[str, Any]]" of "items" incompatible with return type "_odict_items[Any, Any]" in supertype "collections.OrderedDict"  [override]
+httpie\utils.py:65: error: Return type "list[tuple[str, Any]]" of "items" incompatible with return type "dict_items[Any, Any]" in supertype "builtins.dict"  [override]
+httpie\utils.py:65: error: Return type "list[tuple[str, Any]]" of "items" incompatible with return type "ItemsView[Any, Any]" in supertype "typing.Mapping"  [override]
+httpie\utils.py:158: error: Incompatible default for parameter "now" (default has type "None", parameter has type "float")  [assignment]
+httpie\utils.py:158: note: PEP 484 prohibits implicit Optional. Accordingly, mypy has changed its default to no_implicit_optional=True
+httpie\utils.py:158: note: Use https://github.com/hauntsaninja/no_implicit_optional to automatically upgrade your codebase
+httpie\utils.py:170: error: Incompatible types in assignment (expression has type "list[dict[str, str]]", variable has type "str")  [assignment]
+httpie\utils.py:172: error: Argument 1 to "dict" has incompatible type "tuple[str]"; expected "Iterable[tuple[str, str]]"  [arg-type]
+httpie\utils.py:180: error: Invalid index type "str" for "str"; expected type "SupportsIndex | slice[SupportsIndex | None, SupportsIndex | None, SupportsIndex | None]"  [index]
+httpie\utils.py:181: error: "str" has no attribute "get"  [attr-defined]
+httpie\utils.py:184: error: "str" has no attribute "get"  [attr-defined]
+httpie\manager\compat.py:25: error: Missing return statement  [return]
+httpie\manager\compat.py:40: error: Incompatible return value type (got "str | None", expected "list[str]")  [return-value]
+httpie\manager\compat.py:66: error: List item 0 has incompatible type "str"; expected "list[str]"  [list-item]
+httpie\manager\compat.py:66: error: List item 1 has incompatible type "str"; expected "list[str]"  [list-item]
+httpie\manager\compat.py:66: error: List item 2 has incompatible type "str"; expected "list[str]"  [list-item]
+httpie\manager\compat.py:68: error: Argument 1 to "_run_pip_subprocess" has incompatible type "list[list[str]]"; expected "list[str]"  [arg-type]
+httpie\output\ui\rich_palette.py:14: error: Unsupported operand types for | ("ColorString" and "GenericColor")  [operator]
+httpie\output\ui\rich_palette.py:15: error: Unsupported operand types for | ("ColorString" and "GenericColor")  [operator]
+httpie\output\ui\rich_palette.py:16: error: Unsupported operand types for | ("ColorString" and "GenericColor")  [operator]
+httpie\output\ui\rich_palette.py:17: error: Unsupported operand types for | ("ColorString" and "GenericColor")  [operator]
+httpie\output\ui\rich_palette.py:18: error: Unsupported operand types for | ("ColorString" and "GenericColor")  [operator]
+httpie\output\ui\rich_palette.py:19: error: Unsupported operand types for | ("ColorString" and "GenericColor")  [operator]
+httpie\output\ui\rich_palette.py:20: error: Unsupported operand types for | ("ColorString" and "GenericColor")  [operator]
+httpie\output\ui\rich_palette.py:21: error: Unsupported operand types for | ("ColorString" and "GenericColor")  [operator]
+httpie\output\ui\rich_palette.py:22: error: Unsupported operand types for | ("ColorString" and "GenericColor")  [operator]
+httpie\output\ui\rich_palette.py:41: error: Signature of "get" incompatible with supertype "builtins.dict"  [override]
+httpie\output\ui\rich_palette.py:41: note:      Superclass:
+httpie\output\ui\rich_palette.py:41: note:          @overload
+httpie\output\ui\rich_palette.py:41: note:          def get(self, Any, None = ..., /) -> Any | None
+httpie\output\ui\rich_palette.py:41: note:          @overload
+httpie\output\ui\rich_palette.py:41: note:          def get(self, Any, Any, /) -> Any
+httpie\output\ui\rich_palette.py:41: note:          @overload
+httpie\output\ui\rich_palette.py:41: note:          def [_T] get(self, Any, _T, /) -> Any | _T
+httpie\output\ui\rich_palette.py:41: note:      Subclass:
+httpie\output\ui\rich_palette.py:41: note:          def get(self, key: Any) -> Any
+httpie\output\ui\rich_palette.py:41: error: Signature of "get" incompatible with supertype "typing.Mapping"  [override]
+httpie\output\ui\rich_palette.py:41: note:      Superclass:
+httpie\output\ui\rich_palette.py:41: note:          @overload
+httpie\output\ui\rich_palette.py:41: note:          def get(self, Any, /) -> Any | None
+httpie\output\ui\rich_palette.py:41: note:          @overload
+httpie\output\ui\rich_palette.py:41: note:          def get(self, Any, Any, /) -> Any
+httpie\output\ui\rich_palette.py:41: note:          @overload
+httpie\output\ui\rich_palette.py:41: note:          def [_T] get(self, Any, _T, /) -> Any | _T
+httpie\output\ui\rich_palette.py:41: note:      Subclass:
+httpie\output\ui\rich_palette.py:41: note:          def get(self, key: Any) -> Any
+httpie\output\ui\rich_palette.py:58: error: Argument 1 to "ChainMap" has incompatible type "MappingProxyType[str, GenericColor]"; expected "MutableMapping[str, ColorString]"  [arg-type]
+httpie\output\ui\rich_palette.py:62: error: Incompatible types in assignment (expression has type "GenericColor", variable has type "ColorString")  [assignment]
+httpie\output\ui\rich_palette.py:67: error: "ColorString" has no attribute "apply_style"  [attr-defined]
+httpie\output\ui\rich_palette.py:68: error: Argument 2 to "Style" has incompatible type "**dict[str, bool]"; expected "Color | str | None"  [arg-type]
+httpie\output\ui\rich_palette.py:68: error: Argument 2 to "Style" has incompatible type "**dict[str, bool]"; expected "str | None"  [arg-type]
+httpie\output\ui\rich_palette.py:68: error: Argument 2 to "Style" has incompatible type "**dict[str, bool]"; expected "dict[str, Any] | None"  [arg-type]
+httpie\output\ui\rich_palette.py:68: note: "dict" is invariant -- see https://mypy.readthedocs.io/en/stable/common_issues.html#variance
+httpie\output\ui\rich_palette.py:68: note: Consider using "Mapping" instead, which is covariant in the value type
+httpie\plugins\manager.py:88: error: Key expression in dictionary comprehension has incompatible type "None"; expected type "str"  [misc]
+httpie\ssl_.py:44: error: Incompatible default for parameter "ssl_version" (default has type "None", parameter has type "str")  [assignment]
+httpie\ssl_.py:44: note: PEP 484 prohibits implicit Optional. Accordingly, mypy has changed its default to no_implicit_optional=True
+httpie\ssl_.py:44: note: Use https://github.com/hauntsaninja/no_implicit_optional to automatically upgrade your codebase
+httpie\ssl_.py:45: error: Incompatible default for parameter "ciphers" (default has type "None", parameter has type "str")  [assignment]
+httpie\ssl_.py:45: note: PEP 484 prohibits implicit Optional. Accordingly, mypy has changed its default to no_implicit_optional=True
+httpie\ssl_.py:45: note: Use https://github.com/hauntsaninja/no_implicit_optional to automatically upgrade your codebase
+httpie\ssl_.py:73: error: Incompatible default for parameter "ssl_version" (default has type "None", parameter has type "str")  [assignment]
+httpie\ssl_.py:73: note: PEP 484 prohibits implicit Optional. Accordingly, mypy has changed its default to no_implicit_optional=True
+httpie\ssl_.py:73: note: Use https://github.com/hauntsaninja/no_implicit_optional to automatically upgrade your codebase
+httpie\ssl_.py:74: error: Incompatible default for parameter "ciphers" (default has type "None", parameter has type "str")  [assignment]
+httpie\ssl_.py:74: note: PEP 484 prohibits implicit Optional. Accordingly, mypy has changed its default to no_implicit_optional=True
+httpie\ssl_.py:74: note: Use https://github.com/hauntsaninja/no_implicit_optional to automatically upgrade your codebase
+httpie\models.py:3: error: Library stubs not installed for "requests"  [import-untyped]
+httpie\output\lexers\metadata.py:1: error: Library stubs not installed for "pygments"  [import-untyped]
+httpie\output\lexers\metadata.py:1: note: Hint: "python3 -m pip install types-Pygments"
+httpie\config.py:65: error: Missing return statement  [return]
+httpie\config.py:139: error: Need type annotation for "DEFAULTS"  [var-annotated]
+httpie\config.py:153: error: No return value expected  [return-value]
+httpie\config.py:159: error: "_configured_path" of "Config" does not return a value (it only ever returns None)  [func-returns-value]
+httpie\config.py:159: error: Incompatible return value type (got "None", expected "Path")  [return-value]
+httpie\config.py:163: error: "_configured_path" of "Config" does not return a value (it only ever returns None)  [func-returns-value]
+httpie\config.py:163: error: Incompatible return value type (got "None", expected "Path")  [return-value]
+httpie\config.py:172: error: Incompatible return value type (got "Any | None", expected "bool")  [return-value]
+httpie\output\formatters\xml.py:16: error: Library stubs not installed for "defusedxml.minidom"  [import-untyped]
+httpie\output\formatters\xml.py:16: note: Hint: "python3 -m pip install types-defusedxml"
+httpie\output\formatters\xml.py:20: error: Missing return statement  [return]
+httpie\output\formatters\xml.py:38: error: No overload variant of "toprettyxml" of "Node" matches argument type "dict[str, str]"  [call-overload]
+httpie\output\formatters\xml.py:38: note: Possible overload variants:
+httpie\output\formatters\xml.py:38: note:     def toprettyxml(self, indent: str = ..., newl: str = ..., encoding: None = ..., standalone: bool | None = ...) -> str
+httpie\output\formatters\xml.py:38: note:     def toprettyxml(self, indent: str, newl: str, encoding: str, standalone: bool | None = ...) -> bytes
+httpie\output\formatters\xml.py:38: note:     def toprettyxml(self, indent: str = ..., newl: str = ..., *, encoding: str, standalone: bool | None = ...) -> bytes
+httpie\output\formatters\xml.py:64: error: Library stubs not installed for "defusedxml.common"  [import-untyped]
+httpie\context.py:14: error: Incompatible types in assignment (expression has type "None", variable has type Module)  [assignment]
+httpie\context.py:61: error: Incompatible types in assignment (expression has type "None", variable has type "str")  [assignment]
+httpie\context.py:64: error: Incompatible types in assignment (expression has type "None", variable has type "str")  [assignment]
+httpie\context.py:82: error: Library stubs not installed for "colorama.initialise"  [import-untyped]
+httpie\context.py:82: note: Hint: "python3 -m pip install types-colorama"
+httpie\context.py:82: error: Library stubs not installed for "colorama"  [import-untyped]
+httpie\context.py:137: error: Incompatible types in assignment (expression has type "None", variable has type "Config")  [assignment]
+httpie\context.py:148: error: Argument 1 to "log_error" of "Environment" has incompatible type "ConfigFileError"; expected "str"  [arg-type]
+httpie\context.py:178: error: Argument "style" to "print" of "Console" has incompatible type "GenericColor"; expected "str | Style | None"  [arg-type]
+httpie\uploads.py:9: error: Library stubs not installed for "requests"  [import-untyped]
+httpie\uploads.py:10: error: Library stubs not installed for "requests.utils"  [import-untyped]
+httpie\uploads.py:13: error: Cannot find implementation or library stub for module named "requests_toolbelt"  [import-not-found]
+httpie\uploads.py:169: error: Cannot assign to a method  [method-assign]
+httpie\uploads.py:205: error: Incompatible types in assignment (expression has type "Any | IO[Any]", variable has type "bytes")  [assignment]
+httpie\uploads.py:209: error: Item "str" of "str | bytes | IO[Any] | Any | RequestDataDict" has no attribute "read"  [union-attr]
+httpie\uploads.py:209: error: Item "bytes" of "str | bytes | IO[Any] | Any | RequestDataDict" has no attribute "read"  [union-attr]
+httpie\uploads.py:209: error: Item "RequestDataDict" of "str | bytes | IO[Any] | Any | RequestDataDict" has no attribute "read"  [union-attr]
+httpie\uploads.py:232: error: Incompatible default for parameter "boundary" (default has type "None", parameter has type "str")  [assignment]
+httpie\uploads.py:232: note: PEP 484 prohibits implicit Optional. Accordingly, mypy has changed its default to no_implicit_optional=True
+httpie\uploads.py:232: note: Use https://github.com/hauntsaninja/no_implicit_optional to automatically upgrade your codebase
+httpie\uploads.py:233: error: Incompatible default for parameter "content_type" (default has type "None", parameter has type "str")  [assignment]
+httpie\uploads.py:233: note: PEP 484 prohibits implicit Optional. Accordingly, mypy has changed its default to no_implicit_optional=True
+httpie\uploads.py:233: note: Use https://github.com/hauntsaninja/no_implicit_optional to automatically upgrade your codebase
+httpie\output\ui\rich_progress.py:41: error: Argument 1 to "decimal" has incompatible type "float"; expected "int"  [arg-type]
+httpie\output\ui\rich_progress.py:80: error: Argument 1 to "decimal" has incompatible type "float"; expected "int"  [arg-type]
+httpie\output\ui\rich_progress.py:92: error: Argument "observed_steps" to "_print_summary" of "BaseDisplay" has incompatible type "float"; expected "int"  [arg-type]
+httpie\output\ui\rich_progress.py:126: error: Argument "completed" to "add_task" of "Progress" has incompatible type "float"; expected "int"  [arg-type]
+httpie\output\ui\rich_progress.py:139: error: Argument "observed_steps" to "_print_summary" of "BaseDisplay" has incompatible type "float"; expected "int"  [arg-type]
+httpie\output\formatters\colors.py:4: error: Library stubs not installed for "pygments.formatters"  [import-untyped]
+httpie\output\formatters\colors.py:4: error: Library stubs not installed for "pygments"  [import-untyped]
+httpie\output\formatters\colors.py:5: error: Library stubs not installed for "pygments.lexer"  [import-untyped]
+httpie\output\formatters\colors.py:6: error: Library stubs not installed for "pygments.lexers"  [import-untyped]
+httpie\output\formatters\colors.py:7: error: Library stubs not installed for "pygments.style"  [import-untyped]
+httpie\output\formatters\colors.py:8: error: Library stubs not installed for "pygments.styles"  [import-untyped]
+httpie\output\formatters\colors.py:9: error: Library stubs not installed for "pygments.token"  [import-untyped]
+httpie\output\formatters\colors.py:10: error: Library stubs not installed for "pygments.formatters.terminal"  [import-untyped]
+httpie\output\formatters\colors.py:10: note: Hint: "python3 -m pip install types-Pygments"
+httpie\output\formatters\colors.py:11: error: Library stubs not installed for "pygments.formatters.terminal256"  [import-untyped]
+httpie\output\formatters\colors.py:13: error: Library stubs not installed for "pygments.lexers.data"  [import-untyped]
+httpie\output\formatters\colors.py:14: error: Library stubs not installed for "pygments.lexers.special"  [import-untyped]
+httpie\output\formatters\colors.py:15: error: Library stubs not installed for "pygments.lexers.text"  [import-untyped]
+httpie\output\formatters\colors.py:16: error: Library stubs not installed for "pygments.util"  [import-untyped]
+httpie\output\processing.py:19: error: Missing return statement  [return]
+httpie\sessions.py:13: error: Library stubs not installed for "requests.auth"  [import-untyped]
+httpie\sessions.py:14: error: Library stubs not installed for "requests.cookies"  [import-untyped]
+httpie\sessions.py:67: error: "Cookie" has no attribute "_rest"  [attr-defined]
+httpie\sessions.py:110: error: Incompatible types in assignment (expression has type "Path", variable has type "str")  [assignment]
+httpie\sessions.py:125: error: Incompatible types in assignment (expression has type "str", base class "BaseConfigDict" defined the type as "None")  [assignment]
+httpie\sessions.py:126: error: Incompatible types in assignment (expression has type "str", base class "BaseConfigDict" defined the type as "None")  [assignment]
+httpie\sessions.py:276: error: Return value expected  [return-value]
+httpie\sessions.py:299: error: Argument 1 to "get_auth" of "AuthPlugin" has incompatible type "**dict[str, None]"; expected "str"  [arg-type]
+httpie\cli\argtypes.py:21: error: Argument 1 of "__eq__" is incompatible with supertype "builtins.object"; supertype defines the argument type as "object"  [override]
+httpie\cli\argtypes.py:21: note: This violates the Liskov substitution principle
+httpie\cli\argtypes.py:21: note: See https://mypy.readthedocs.io/en/stable/common_issues.html#incompatible-overrides
+httpie\cli\argtypes.py:21: note: It is recommended for "__eq__" to work with arbitrary objects, for example:
+httpie\cli\argtypes.py:21: note:     def __eq__(self, other: object) -> bool:
+httpie\cli\argtypes.py:21: note:         if not isinstance(other, KeyValueArg):
+httpie\cli\argtypes.py:21: note:             return NotImplemented
+httpie\cli\argtypes.py:21: note:         return <logic to compare two KeyValueArg instances>
+httpie\cli\argtypes.py:60: error: Need type annotation for "special_characters" (hint: "special_characters: set[<type>] = ...")  [var-annotated]
+httpie\cli\argtypes.py:229: error: Incompatible types in assignment (expression has type "int", variable has type "bool")  [assignment]
+httpie\cli\argtypes.py:231: error: Incompatible types in assignment (expression has type "str", variable has type "bool")  [assignment]
+httpie\cli\requestitems.py:76: error: Dict entry 8 has incompatible type "frozenset[str]": "tuple[Callable[[Any], dict[str, str | bool | int | list[Any] | dict[Any, Any]]], RequestJSONDataDict | RequestDataDict]"; expected "str": "tuple[Callable[..., Any], dict[Any, Any]]"  [dict-item]
+httpie\cli\requestitems.py:103: error: Invalid index type "frozenset[str]" for "dict[str, tuple[Callable[..., Any], dict[Any, Any]]]"; expected type "str"  [index]
+httpie\cli\requestitems.py:136: error: Incompatible return value type (got "Literal[''] | None", expected "str")  [return-value]
+httpie\cli\requestitems.py:143: error: Incompatible return value type (got "str | None", expected "str")  [return-value]
+httpie\cli\requestitems.py:151: error: Item "None" of "str | None" has no attribute "split"  [union-attr]
+httpie\cli\requestitems.py:173: error: Incompatible return value type (got "Callable[[KeyValueArg], str | bool | int | list[Any] | dict[Any, Any]]", expected "Callable[[], str]")  [return-value]
+httpie\cli\requestitems.py:190: error: Incompatible return value type (got "str | None", expected "str")  [return-value]
+httpie\cli\requestitems.py:204: error: Argument 2 to "load_json" has incompatible type "str | None"; expected "str"  [arg-type]
+httpie\cli\requestitems.py:215: error: Value of type variable "AnyStr" of "expanduser" cannot be "str | None"  [type-var]
+httpie\cli\requestitems.py:215: error: Argument 1 to "open" has incompatible type "str | None"; expected "int | str | bytes | PathLike[str] | PathLike[bytes]"  [arg-type]
+httpie\output\streams.py:27: error: Incompatible types in assignment (expression has type "bytes", base class "DataSuppressedError" defined the type as "None")  [assignment]
+httpie\output\streams.py:37: error: Incompatible default for parameter "on_body_chunk_downloaded" (default has type "None", parameter has type "Callable[[bytes], None]")  [assignment]
+httpie\output\streams.py:37: note: PEP 484 prohibits implicit Optional. Accordingly, mypy has changed its default to no_implicit_optional=True
+httpie\output\streams.py:37: note: Use https://github.com/hauntsaninja/no_implicit_optional to automatically upgrade your codebase
+httpie\output\streams.py:73: error: Function "on_body_chunk_downloaded" could always be true in boolean context  [truthy-function]
+httpie\output\streams.py:78: error: Incompatible types in "yield" (actual type "None", expected type "bytes")  [misc]
+httpie\output\streams.py:118: error: Incompatible default for parameter "mime_overwrite" (default has type "None", parameter has type "str")  [assignment]
+httpie\output\streams.py:118: note: PEP 484 prohibits implicit Optional. Accordingly, mypy has changed its default to no_implicit_optional=True
+httpie\output\streams.py:118: note: Use https://github.com/hauntsaninja/no_implicit_optional to automatically upgrade your codebase
+httpie\output\streams.py:119: error: Incompatible default for parameter "encoding_overwrite" (default has type "None", parameter has type "str")  [assignment]
+httpie\output\streams.py:119: note: PEP 484 prohibits implicit Optional. Accordingly, mypy has changed its default to no_implicit_optional=True
+httpie\output\streams.py:119: note: Use https://github.com/hauntsaninja/no_implicit_optional to automatically upgrade your codebase
+httpie\output\streams.py:128: error: Need type annotation for "_encoding_guesses" (hint: "_encoding_guesses: list[<type>] = ...")  [var-annotated]
+httpie\output\streams.py:140: error: Unsupported right operand type for in ("int")  [operator]
+httpie\output\streams.py:142: error: Incompatible types in assignment (expression has type "str", variable has type "int")  [assignment]
+httpie\output\streams.py:142: error: Argument 1 to "decode_chunk" of "EncodedStream" has incompatible type "int"; expected "str"  [arg-type]
+httpie\output\streams.py:143: error: Argument 1 to "smart_encode" has incompatible type "int"; expected "str"  [arg-type]
+httpie\output\streams.py:143: error: Unsupported operand types for + ("bytes" and "int")  [operator]
+httpie\output\streams.py:146: error: Argument 1 to "smart_decode" has incompatible type "str"; expected "bytearray | bytes"  [arg-type]
+httpie\output\streams.py:146: error: Argument 2 to "smart_decode" has incompatible type "str | None"; expected "str"  [arg-type]
+httpie\output\streams.py:151: error: Missing return statement  [return]
+httpie\output\streams.py:202: error: Unsupported right operand type for in ("int")  [operator]
+httpie\output\streams.py:209: error: Argument 1 to "extend" of "bytearray" has incompatible type "int"; expected "Iterable[SupportsIndex]"  [arg-type]
+httpie\output\streams.py:210: error: Argument 1 to "extend" of "bytearray" has incompatible type "int"; expected "Iterable[SupportsIndex]"  [arg-type]
+httpie\output\streams.py:211: error: Incompatible types in assignment (expression has type "str", variable has type "bytearray")  [assignment]
+httpie\output\streams.py:211: error: Argument 1 to "convert" of "ConverterPlugin" has incompatible type "bytearray"; expected "bytes"  [arg-type]
+httpie\output\streams.py:216: error: Argument 1 to "process_body" of "PrettyStream" has incompatible type "int"; expected "str | bytes"  [arg-type]
+httpie\output\streams.py:216: error: Unsupported operand types for + ("bytes" and "int")  [operator]
+httpie\output\streams.py:223: error: Argument 1 to "decode_chunk" of "EncodedStream" has incompatible type "bytes"; expected "str"  [arg-type]
+httpie\output\streams.py:252: error: Incompatible types in assignment (expression has type "str", variable has type "bytearray")  [assignment]
+httpie\output\streams.py:252: error: Argument 1 to "convert" of "ConverterPlugin" has incompatible type "bytearray"; expected "bytes"  [arg-type]
+httpie\output\streams.py:254: error: Argument 1 to "process_body" of "PrettyStream" has incompatible type "bytearray"; expected "str | bytes"  [arg-type]
+httpie\client.py:10: error: Library stubs not installed for "requests"  [import-untyped]
+httpie\client.py:10: note: Hint: "python3 -m pip install types-requests"
+httpie\client.py:10: note: (or run "mypy --install-types" to install all missing stub packages)
+httpie\client.py:10: note: See https://mypy.readthedocs.io/en/stable/running_mypy.html#missing-imports
+httpie\client.py:46: error: Incompatible default for parameter "request_body_read_callback" (default has type "None", parameter has type "Callable[[bytes], None]")  [assignment]
+httpie\client.py:46: note: PEP 484 prohibits implicit Optional. Accordingly, mypy has changed its default to no_implicit_optional=True
+httpie\client.py:46: note: Use https://github.com/hauntsaninja/no_implicit_optional to automatically upgrade your codebase
+httpie\client.py:63: error: Argument "base_headers" to "make_request_kwargs" has incompatible type "HTTPHeadersDict | None"; expected "HTTPHeadersDict"  [arg-type]
+httpie\client.py:158: error: Incompatible default for parameter "ssl_version" (default has type "None", parameter has type "str")  [assignment]
+httpie\client.py:158: note: PEP 484 prohibits implicit Optional. Accordingly, mypy has changed its default to no_implicit_optional=True
+httpie\client.py:158: note: Use https://github.com/hauntsaninja/no_implicit_optional to automatically upgrade your codebase
+httpie\client.py:159: error: Incompatible default for parameter "ciphers" (default has type "None", parameter has type "str")  [assignment]
+httpie\client.py:159: note: PEP 484 prohibits implicit Optional. Accordingly, mypy has changed its default to no_implicit_optional=True
+httpie\client.py:159: note: Use https://github.com/hauntsaninja/no_implicit_optional to automatically upgrade your codebase
+httpie\client.py:169: error: Argument "ssl_version" to "HTTPieHTTPSAdapter" has incompatible type "Any | None"; expected "str"  [arg-type]
+httpie\client.py:317: error: Incompatible types in assignment (expression has type "str", variable has type "dict[str, Any]")  [assignment]
+httpie\client.py:321: error: Incompatible types in assignment (expression has type "str", variable has type "dict[str, Any]")  [assignment]
+httpie\client.py:322: error: Incompatible return value type (got "dict[str, Any]", expected "str")  [return-value]
+httpie\client.py:328: error: Incompatible default for parameter "base_headers" (default has type "None", parameter has type "HTTPHeadersDict")  [assignment]
+httpie\client.py:328: note: PEP 484 prohibits implicit Optional. Accordingly, mypy has changed its default to no_implicit_optional=True
+httpie\client.py:328: note: Use https://github.com/hauntsaninja/no_implicit_optional to automatically upgrade your codebase
+httpie\cli\argparser.py:10: error: Library stubs not installed for "requests.utils"  [import-untyped]
+httpie\cli\argparser.py:90: error: Signature of "parse_args" incompatible with supertype "argparse.ArgumentParser"  [override]
+httpie\cli\argparser.py:90: note:      Superclass:
+httpie\cli\argparser.py:90: note:          @overload
+httpie\cli\argparser.py:90: note:          def parse_args(self, args: Iterable[str] | None = ..., namespace: None = ...) -> Namespace
+httpie\cli\argparser.py:90: note:          @overload
+httpie\cli\argparser.py:90: note:          def [_N] parse_args(self, args: Iterable[str] | None, namespace: _N) -> _N
+httpie\cli\argparser.py:90: note:          @overload
+httpie\cli\argparser.py:90: note:          def [_N] parse_args(self, *, namespace: _N) -> _N
+httpie\cli\argparser.py:90: note:      Subclass:
+httpie\cli\argparser.py:90: note:          def parse_args(self, env: Environment, args: Any = ..., namespace: Any = ...) -> Namespace
+httpie\cli\argparser.py:151: error: Signature of "parse_args" incompatible with supertype "argparse.ArgumentParser"  [override]
+httpie\cli\argparser.py:151: note:      Superclass:
+httpie\cli\argparser.py:151: note:          @overload
+httpie\cli\argparser.py:151: note:          def parse_args(self, args: Iterable[str] | None = ..., namespace: None = ...) -> Namespace
+httpie\cli\argparser.py:151: note:          @overload
+httpie\cli\argparser.py:151: note:          def [_N] parse_args(self, args: Iterable[str] | None, namespace: _N) -> _N
+httpie\cli\argparser.py:151: note:          @overload
+httpie\cli\argparser.py:151: note:          def [_N] parse_args(self, *, namespace: _N) -> _N
+httpie\cli\argparser.py:151: note:      Subclass:
+httpie\cli\argparser.py:151: note:          def parse_args(self, env: Environment, args: Any = ..., namespace: Any = ...) -> Namespace
+httpie\cli\options.py:136: error: Incompatible types in assignment (expression has type "bool", target has type "list[str]")  [assignment]
+httpie\cli\options.py:139: error: Argument 1 to "update" of "MutableMapping" has incompatible type "dict[str, bool]"; expected "SupportsKeysAndGetItem[str, list[str]]"  [arg-type]
+httpie\cli\options.py:195: error: Incompatible default for parameter "parser_type" (default has type "type[HTTPieArgumentParser]", parameter has type "ParserType")  [assignment]
+httpie\cli\options.py:202: error: "ArgumentParser" has no attribute "spec"  [attr-defined]
+httpie\cli\options.py:221: error: Incompatible return value type (got "ArgumentParser", expected "ParserType")  [return-value]
+httpie\output\ui\rich_help.py:69: error: Argument "style" to "Text" has incompatible type "GenericColor | None"; expected "str | Style"  [arg-type]
+httpie\output\ui\rich_help.py:82: error: "AbstractSet[str]" has no attribute "intersection"  [attr-defined]
+httpie\output\ui\rich_help.py:93: error: "AbstractSet[str]" has no attribute "intersection"  [attr-defined]
+httpie\output\ui\rich_help.py:101: error: Argument "style" to "append" of "Text" has incompatible type "GenericColor"; expected "str | Style | None"  [arg-type]
+httpie\output\ui\rich_help.py:105: error: Argument "style" to "append" of "Text" has incompatible type "GenericColor"; expected "str | Style | None"  [arg-type]
+httpie\output\ui\rich_help.py:110: error: Argument "style" to "append" of "Text" has incompatible type "GenericColor"; expected "str | Style | None"  [arg-type]
+httpie\output\ui\rich_help.py:120: error: Argument "style" to "append" of "Text" has incompatible type "GenericColor"; expected "str | Style | None"  [arg-type]
+httpie\output\ui\rich_help.py:132: error: Argument 1 to "__call__" of "Highlighter" has incompatible type "str | None"; expected "str | Text"  [arg-type]
+httpie\output\ui\rich_help.py:137: error: Argument "style" to "Text" has incompatible type "GenericColor"; expected "str | Style"  [arg-type]
+httpie\output\ui\rich_help.py:156: error: Argument "style" to "Text" has incompatible type "GenericColor"; expected "str | Style"  [arg-type]
+httpie\output\ui\rich_help.py:167: error: Argument 1 to "join" of "str" has incompatible type "Any | None"; expected "Iterable[str]"  [arg-type]
+httpie\output\ui\rich_help.py:185: error: List comprehension has incompatible type List[tuple[Padding, Any, Any]]; expected List[list[JupyterMixin]]  [misc]
+httpie\output\ui\rich_help.py:189: error: Argument "style" to "Text" has incompatible type "GenericColor"; expected "str | Style"  [arg-type]
+httpie\output\ui\rich_help.py:206: error: Argument "style" to "Text" has incompatible type "GenericColor"; expected "str | Style"  [arg-type]
+httpie\output\ui\rich_help.py:212: error: Argument 1 to "add_row" of "Table" has incompatible type "*list[JupyterMixin]"; expected "ConsoleRenderable | RichCast | str | None"  [arg-type]
+httpie\output\ui\rich_help.py:215: error: Argument "style" to "Text" has incompatible type "GenericColor"; expected "str | Style"  [arg-type]
+httpie\output\ui\rich_help.py:220: error: Argument "style" to "Text" has incompatible type "GenericColor"; expected "str | Style"  [arg-type]
+httpie\output\ui\rich_help.py:228: error: Item "None" of "str | None" has no attribute "rstrip"  [union-attr]
+httpie\manager\cli.py:59: error: Incompatible types in assignment (expression has type "dict[Collection[str], Sequence[Collection[str]]]", target has type "dict[str, Collection[Collection[str]]]")  [assignment]
+httpie\manager\cli.py:98: error: Incompatible types in assignment (expression has type "dict[str, Collection[Collection[str]]]", variable has type "dict[str, dict[str, Collection[Collection[str]]]]")  [assignment]
+httpie\manager\tasks\plugins.py:79: error: Incompatible types in assignment (expression has type "None", variable has type "PipError")  [assignment]
+httpie\manager\tasks\plugins.py:132: error: Missing return statement  [return]
+httpie\manager\tasks\plugins.py:148: error: Missing return statement  [return]
+httpie\manager\tasks\plugins.py:154: error: Argument 1 to "Path" has incompatible type "SimplePath"; expected "str | PathLike[str]"  [arg-type]
+httpie\manager\tasks\plugins.py:172: error: Argument 1 to "unlink" has incompatible type "SimplePath"; expected "str | bytes | PathLike[str] | PathLike[bytes]"  [arg-type]
+httpie\manager\tasks\plugins.py:193: error: Incompatible types in assignment (expression has type "int", variable has type "ExitStatus")  [assignment]
+httpie\manager\tasks\plugins.py:235: error: "list" of "PluginInstaller" does not return a value (it only ever returns None)  [func-returns-value]
+httpie\manager\tasks\plugins.py:235: error: Incompatible types in assignment (expression has type "None", variable has type "ExitStatus")  [assignment]
+httpie\downloads.py:13: error: Library stubs not installed for "requests"  [import-untyped]
+httpie\downloads.py:85: error: Missing return statement  [return]
+httpie\downloads.py:115: error: Incompatible types in assignment (expression has type "str | None", variable has type "str")  [assignment]
+httpie\downloads.py:139: error: Module has no attribute "pathconf_names"  [attr-defined]
+httpie\downloads.py:167: error: Incompatible default for parameter "output_file" (default has type "None", parameter has type "IO[Any]")  [assignment]
+httpie\downloads.py:167: note: PEP 484 prohibits implicit Optional. Accordingly, mypy has changed its default to no_implicit_optional=True
+httpie\downloads.py:167: note: Use https://github.com/hauntsaninja/no_implicit_optional to automatically upgrade your codebase
+httpie\output\writer.py:2: error: Library stubs not installed for "requests"  [import-untyped]
+httpie\output\writer.py:69: error: Item "IO[Any]" of "IO[Any] | TextIO" has no attribute "buffer"  [union-attr]
+httpie\output\writer.py:73: error: "Iterable[bytes]" has no attribute "__next__"  [attr-defined]
+httpie\output\writer.py:91: error: "Iterable[bytes]" has no attribute "__next__"  [attr-defined]
+httpie\output\writer.py:141: error: "yield from" can't be applied to "BaseStream"  [misc]
+httpie\output\writer.py:182: error: Incompatible types in assignment (expression has type "type[EncodedStream]", variable has type "type[RawStream]")  [assignment]
+httpie\output\writer.py:184: error: Dict entry 0 has incompatible type "str": "Environment"; expected "str": "int"  [dict-item]
+httpie\output\writer.py:188: error: Dict entry 0 has incompatible type "str": "str | None"; expected "str": "int"  [dict-item]
+httpie\output\writer.py:189: error: Dict entry 1 has incompatible type "str": "str | None"; expected "str": "int"  [dict-item]
+httpie\output\writer.py:192: error: Incompatible types in assignment (expression has type "type[PrettyStream]", variable has type "type[RawStream]")  [assignment]
+httpie\output\writer.py:194: error: Dict entry 0 has incompatible type "str": "Conversion"; expected "str": "int"  [dict-item]
+httpie\output\writer.py:195: error: Dict entry 1 has incompatible type "str": "Formatting"; expected "str": "int"  [dict-item]
+httpie\cli\definition.py:956: error: Need type annotation for "parser"  [var-annotated]
+httpie\internal\daemons.py:67: error: Module has no attribute "fork"  [attr-defined]
+httpie\internal\daemons.py:73: error: Module has no attribute "setsid"  [attr-defined]
+httpie\internal\daemons.py:76: error: Module has no attribute "fork"  [attr-defined]
+httpie\internal\daemons.py:97: error: Argument 1 to "main" has incompatible type "list[str]"; expected "list[str | bytes]"  [arg-type]
+httpie\internal\daemons.py:97: note: "list" is invariant -- see https://mypy.readthedocs.io/en/stable/common_issues.html#variance
+httpie\internal\daemons.py:97: note: Consider using "Sequence" instead, which is covariant
+httpie\internal\update_warnings.py:7: error: Library stubs not installed for "requests"  [import-untyped]
+httpie\internal\update_warnings.py:40: error: Missing return statement  [return]
+httpie\core.py:8: error: Library stubs not installed for "requests"  [import-untyped]
+httpie\core.py:9: error: Library stubs not installed for "pygments"  [import-untyped]
+httpie\core.py:35: error: Incompatible default for parameter "args" (default has type "list[str]", parameter has type "list[str | bytes]")  [assignment]
+httpie\core.py:35: note: "list" is invariant -- see https://mypy.readthedocs.io/en/stable/common_issues.html#variance
+httpie\core.py:35: note: Consider using "Sequence" instead, which is covariant
+httpie\core.py:40: error: Incompatible types in assignment (expression has type "str | bytes", variable has type "str")  [assignment]
+httpie\core.py:41: error: Incompatible types in assignment (expression has type "list[str]", variable has type "list[str | bytes]")  [assignment]
+httpie\core.py:41: note: "list" is invariant -- see https://mypy.readthedocs.io/en/stable/common_issues.html#variance
+httpie\core.py:41: note: Consider using "Sequence" instead, which is covariant
+httpie\core.py:43: error: Argument 1 to "is_daemon_mode" has incompatible type "list[str | bytes]"; expected "list[str]"  [arg-type]
+httpie\core.py:44: error: Argument 2 to "run_daemon_task" has incompatible type "list[str | bytes]"; expected "list[str]"  [arg-type]
+httpie\core.py:77: error: Unexpected keyword argument "env" for overloaded function "parse_args" of "ArgumentParser"  [call-overload]
+httpie\core.py:77: error: No overload variant of "parse_args" of "ArgumentParser" matches argument types "list[str | bytes]", "Environment"  [call-overload]
+httpie\core.py:77: note: Possible overload variants:
+httpie\core.py:77: note:     def parse_args(self, args: Iterable[str] | None = ..., namespace: None = ...) -> Namespace
+httpie\core.py:77: note:     def [_N] parse_args(self, args: Iterable[str] | None, namespace: _N) -> _N
+httpie\core.py:77: note:     def [_N] parse_args(self, *, namespace: _N) -> _N
+httpie\core.py:100: error: Unexpected keyword argument "args"  [call-arg]
+httpie\core.py:100: error: Unexpected keyword argument "env"  [call-arg]
+httpie\core.py:147: error: Incompatible default for parameter "args" (default has type "list[str]", parameter has type "list[str | bytes]")  [assignment]
+httpie\core.py:147: note: "list" is invariant -- see https://mypy.readthedocs.io/en/stable/common_issues.html#variance
+httpie\core.py:147: note: Consider using "Sequence" instead, which is covariant
+httpie\core.py:199: error: Item "None" of "Any | None" has no attribute "headers"  [union-attr]
+httpie\core.py:250: error: Item "None" of "Any | None" has no attribute "url"  [union-attr]
+httpie\core.py:295: error: List comprehension has incompatible type List[str | bytes]; expected List[str]  [misc]
+httpie\manager\__main__.py:32: error: Incompatible default for parameter "args" (default has type "list[str]", parameter has type "list[str | bytes]")  [assignment]
+httpie\manager\__main__.py:32: note: "list" is invariant -- see https://mypy.readthedocs.io/en/stable/common_issues.html#variance
+httpie\manager\__main__.py:32: note: Consider using "Sequence" instead, which is covariant
+httpie\manager\__main__.py:46: error: Argument 1 to "join" of "str" has incompatible type "list[str | bytes]"; expected "Iterable[str]"  [arg-type]
+Found 271 errors in 44 files (checked 78 source files)
